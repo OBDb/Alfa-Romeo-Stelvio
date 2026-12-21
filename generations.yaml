@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio"
+
+generations:
+  - name: "First Generation (Type 949)"
+    start_year: 2017
+    end_year: 2026
+    description: "A mid-size crossover on the Giorgio platform shared with the Giulia, with 2.0 turbo petrol, 2.2 diesel and the Quadrifoglio's 2.9 twin-turbo V6. Facelifted in 2023."
